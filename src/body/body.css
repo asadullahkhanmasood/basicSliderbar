@@ -1,0 +1,10 @@
+.notshow{
+    position: absolute;
+    left: -20rem;
+    transition: 0.2s ease-in;
+}
+.boxshow{
+    position: absolute;
+    left: 0;
+    transition: 0.2s ease-in;
+}
